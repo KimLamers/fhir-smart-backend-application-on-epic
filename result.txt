@@ -1,0 +1,30 @@
+{
+  jwt: 'eyJ0eXAiOiJqd3QiLCJhbGciOiJSUzI1NiIsImtpZCI6InhNNEg4MUx5Z3hQaGdCRTdkWUdkbGhMa3hBYjd4TjM0WnptYlkyUXNZS28ifQ.eyJpc3MiOiI1ODcyYTgxNS0zMzNiLTQzNWMtYTAzMS1lMzIxYzcyMTI2ZTkiLCJzdWIiOiI1ODcyYTgxNS0zMzNiLTQzNWMtYTAzMS1lMzIxYzcyMTI2ZTkiLCJhdWQiOiJodHRwczovL2ZoaXIuZXBpYy5jb20vaW50ZXJjb25uZWN0LWZoaXItb2F1dGgvb2F1dGgyL3Rva2VuIiwianRpIjoiYzY5ZWJlNjctZDRkZC00MjNlLTgxNjktZWNlNzBkMmEzM2FkIiwiZXhwIjoxNzU1MTgxNzY3fQ.XaMalw9At4oMjYJqsjjIozKqFXmBexLVshTuvrvZxBWgF2UJvzEKvSGVNd5IBPcpmYH9GU6SRMNB0XxKJIqxvh7ijNwAsV7VGcy5yzMN6lzPiCd76yFCTAZ5RHoKUdJRcEv4DHpVkAxwKcgA5hgOPgeeraZfOj-OgwRbSBn_3y7y9M-BDpzUu6z-b_wnM1RJfnENjQFCuzX6O09sLVQRyaTp2s_1pPsSVKhfLhoxLIH4jwSROELjbpTxj_S86iyVePwRz3N_dYc5BXduNtDgto3bTtYB9UjDz2y0bWnXWY31V5TGDvBwx3RwdKmsQ-B9sV4Kn-yhwN5r9AVp0a5ajw'
+}
+{
+  url: 'https://fhir.epic.com/interconnect-fhir-oauth/api/FHIR/BulkRequest/8631C523791A11F0A24F005056BECC4A',
+  status: 202,
+  progress: 'Searched 0 patients',
+  data: ''
+}
+waiting 5 secs
+{
+  url: 'https://fhir.epic.com/interconnect-fhir-oauth/api/FHIR/BulkRequest/8631C523791A11F0A24F005056BECC4A',
+  status: 200,
+  progress: undefined,
+  data: {
+    transactionTime: '2025-08-14T14:25:29Z',
+    request: 'https://fhir.epic.com/interconnect-fhir-oauth/api/FHIR/R4/Group/e3iabhmS8rsueyz7vaimuiaSmfGvi.QwjVXJANlPOgR83/$export?_type=patient,observation&_typeFilter=Observation%3Fcategory%3Dlaboratory',
+    requiresAccessToken: 'true',
+    output: [ [Object], [Object] ],
+    error: []
+  }
+}
+Results of lab tests in sandbox (Date: 2025-08-14T14:25:33.845Z)
+Abnormal Observations:
+
+
+Normal Observations:
+
+
+
